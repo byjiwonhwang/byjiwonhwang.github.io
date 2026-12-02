@@ -37,6 +37,17 @@ nav_order: 3
 </li>
 
 <li class="pj-item">
+<div class="pj-period">Sep 2026 – <br>Aug 2028 <br><span class="pj-dur">(2 years)</span></div>
+<div class="pj-body">
+<span class="pj-title">Development and Demonstration of Risk Assessment Automation Technology Using AI Agents and Mobile On-Device Inference</span>
+<span class="pj-title-ko">AI Agent와 모바일 온디바이스 추론 기술을 활용한 위험성평가 자동화 기술 개발 및 실증</span>
+<span class="pj-org">Korea Technology and Information Promotion Agency for SMEs 중소기업기술정보진흥원</span>
+<span class="pj-org">Digital-Based Industrial Accident Prevention Technology Development for Small Manufacturers (R&amp;D) 디지털기반중소제조산재예방기술개발(R&amp;D)</span>
+<span class="pj-role">Research Assistant (Consigned Research Institution) 연구보조원 (위탁연구기관)</span>
+</div>
+</li>
+
+<li class="pj-item">
 <div class="pj-period">July 2026 – <br>Dec 2026 <br><span class="pj-dur">(6 months)</span></div>
 <div class="pj-body">
 <span class="pj-title">S³PARC (2026 Laboratory-Specialized Startup-Leading University Program, Innovation Startup Laboratory Unit Project)</span>
