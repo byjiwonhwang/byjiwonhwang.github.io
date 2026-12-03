@@ -649,7 +649,10 @@ nav_order: 6
     var name = 'news_' + n + (k > 1 ? '_' + k : '');
 
     tryExt(name, 0, function (url) {
-      if (!url) return;
+     if (!url) {
+  loadPhotos(box, n, k + 1, items, button);
+  return;
+}
 
       items.push(url);
 
