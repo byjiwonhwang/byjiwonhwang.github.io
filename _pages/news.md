@@ -253,6 +253,19 @@ nav_order: 6
 <div class="nw-year">2026</div>
 <div class="nw-timeline">
 
+<!-- #21 -->
+<div class="nw-item">
+<div class="nw-badge">
+<span class="nw-badge-month">Dec</span>
+<span class="nw-badge-day">4</span>
+</div>
+<div class="nw-body">
+<div class="nw-text">Received the Outstanding Paper Award in Construction Safety for a study on field-based meteorological data calibration to improve outdoor thermal comfort assessment at construction sites. The paper was presented at the 2025 Fall Conference of the Korean Society of Safety.</div>
+<div class="nw-text-ko">한국안전학회 2025 추계학술대회에서 발표한 「건설 현장의 정확한 실외 열쾌적성 평가를 위한 현장 기반 기상 데이터 보정 모델」로 건설안전 분야 우수논문상을 수상했습니다.</div>
+<div class="nw-photos" data-news="21" data-alt="Outstanding Paper Award certificate from the Korean Society of Safety"></div>
+</div>
+</div>
+
 <!-- #18 -->
 <div class="nw-item">
 <div class="nw-badge">
