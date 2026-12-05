@@ -41,6 +41,7 @@ nav_order: 4
 <span class="aw-title">Outstanding Paper Award in Construction Safety, 2025 Fall Conference</span>
 <span class="aw-title-ko">2025 추계학술대회 건설안전 분야 우수논문상</span>
 <span class="aw-meta"><span class="aw-date">Dec 4, 2026</span><span class="aw-org"> · The Korean Society of Safety 한국안전학회</span></span>
+<a class="aw-link" href="https://s3parc.seoultech.ac.kr/subList/20000004042?pmode=detail&amp;nttSeq=397" target="_blank" rel="noopener noreferrer">News ↗</a>
 </li>
 
 <li class="aw-item">
